@@ -18,7 +18,7 @@ cargo clean
 ## Debian-likes: sudo apt-get install build-essential libreadline-dev zlib1g-dev flex bison libxml2-dev libxslt-dev libssl-dev libxml2-utils xsltproc ccache pkg-config
 ## RHEL-likes: sudo yum install -y bison-devel readline-devel zlib-devel openssl-devel wget ccache && sudo yum groupinstall -y 'Development Tools'
 
-cargo install --locked cargo-pgrx
+cargo install cargo-pgrx --version 0.18.0 --locked
 ```
 
 ## check compatibility
