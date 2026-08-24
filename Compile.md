@@ -35,5 +35,5 @@ cargo tree | grep pgrx
 ```shell
 cargo pgrx init --pg18 /data/app/pg18/bin/pg_config
 export RUSTFLAGS="-C link-arg=-Wl,--no-gc-sections"
-cargo pgrx package --pg-config /data/app/pg18/bin/pg_config --feature pg18
+cargo pgrx package --pg-config /data/app/pg18/bin/pg_config --features pg18
 ```
